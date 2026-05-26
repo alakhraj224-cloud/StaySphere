@@ -1,0 +1,33 @@
+# dependencies
+node_modules
+
+# next
+.next
+
+# build
+dist
+build
+
+# environment
+.env
+.env.local
+
+# turbo
+.turbo
+
+# logs
+logs
+*.log
+
+# prisma
+prisma/dev.db
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode
+
+# coverage
+coverage
